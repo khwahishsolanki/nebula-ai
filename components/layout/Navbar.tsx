@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
-import { Star, LayoutDashboard, Globe, MessageCircle, Settings, Heart, Sparkles } from "lucide-react";
+import { Star, LayoutDashboard, Globe, MessageCircle, Settings, Heart, Sparkles, Calendar, Moon } from "lucide-react";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { MOCK_USER } from "@/lib/mock-data";
 import { cn } from "@/lib/utils";
@@ -12,6 +12,8 @@ const navItems = [
   { href: "/birth-chart", label: "Birth Chart", icon: Star },
   { href: "/compatibility", label: "Compatibility", icon: Heart },
   { href: "/chat", label: "AI Chat", icon: MessageCircle },
+  { href: "/weekly", label: "Weekly", icon: Calendar },
+  { href: "/monthly", label: "Monthly", icon: Moon },
   { href: "/explore", label: "Explore", icon: Globe },
   { href: "/settings", label: "Settings", icon: Settings },
 ];
